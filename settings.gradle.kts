@@ -1,20 +1,9 @@
 pluginManagement {
-    repositories {
-        // Tambahkan mirror Google di paling atas
-        maven { url = uri("https://maven-central-eu.storage-download.googleapis.com/maven2/") }
-        google()
-        mavenCentral()
-        gradlePluginPortal()
-    }
+    repositories { google(); mavenCentral(); gradlePluginPortal() }
 }
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        // Tambahkan mirror Google di paling atas
-        maven { url = uri("https://maven-central-eu.storage-download.googleapis.com/maven2/") }
-        google()
-        mavenCentral()
-    }
+    repositories { google(); mavenCentral() }
 }
-rootProject.name = "NanoStudioAI"
+rootProject.name = "ElmMotorScan"
 include(":app")
